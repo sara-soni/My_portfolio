@@ -99,7 +99,7 @@ export default function Home() {
             transition={{ delay: 0.32 }}
             className="inline-flex items-center rounded-full border border-primary-200 bg-primary-50/80 px-3.5 py-1.5 text-[11px] font-bold uppercase tracking-widest text-primary-700 dark:border-primary-400/30 dark:bg-primary-500/10 dark:text-primary-300"
           >
-            Available for freelance / internship
+            Available for internship
           </motion.div>
 
           <div className="flex flex-wrap gap-2.5">
