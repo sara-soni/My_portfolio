@@ -1,0 +1,163 @@
+{
+    "profile":  {
+                    "name":  "Sara Soni",
+                    "title":  "Full Stack Developer",
+                    "intro":  "Organized and dependable developer skilled in full-stack development, problem solving, and modern web technologies. Passionate about building scalable applications and continuously learning new technologies to improve software performance and user experience.",
+                    "location":  "Bengaluru, India",
+                    "email":  "sarasoni145@gmail.com",
+                    "links":  {
+                                  "github":  "https://github.com/sara-soni",
+                                  "linkedin":  "https://www.linkedin.com/in/sara-soni-b07394311/",
+                                  "geeksforgeeks":  "https://www.geeksforgeeks.org/profile/sarasomhxd?tab=activity",
+                                  "leetcode":  "https://leetcode.com/u/sarasoni68/"
+                              },
+                    "resumeUrl":  "./sara_resume.pdf",
+                    "photoUrl":  "https://placehold.co/360x360/png",
+                    "hero3dAssets":  [
+                                         "/3d/shape-sphere.svg",
+                                         "/3d/shape-ring.svg",
+                                         "/3d/shape-cube.svg"
+                                     ],
+                    "hero3dGirl":  "/hero-girl.png"
+                },
+    "about":  {
+                  "introduction":  "I am a Computer Science student at New Horizon College of Engineering with strong interest in software development, data structures, and full-stack web technologies. I enjoy building scalable applications and solving complex programming problems.",
+                  "education":  [
+                                    {
+                                        "degree":  "B.E. Computer Science",
+                                        "institution":  "New Horizon College of Engineering, Bengaluru",
+                                        "date":  "Expected July 2028"
+                                    },
+                                    {
+                                        "degree":  "Intermediate - PCM",
+                                        "institution":  "Sant Xavier Public School, Sultanpur, UP",
+                                        "date":  "July 2023"
+                                    },
+                                    {
+                                        "degree":  "Matriculation",
+                                        "institution":  "SVM, Sultanpur, India",
+                                        "date":  "July 2021"
+                                    }
+                                ],
+                  "experience":  [
+                                     {
+                                         "role":  "Full Stack Developer Intern",
+                                         "company":  "LABMENTIX (Remote)",
+                                         "date":  "Aug 2025 - Present",
+                                         "summary":  "Worked on full-stack web applications and contributed to building scalable systems using modern technologies."
+                                     },
+                                     {
+                                         "role":  "Volunteer",
+                                         "company":  "NSS Bangalore",
+                                         "date":  "Nov 2024 - Present",
+                                         "summary":  "Participated in multiple college events and community activities."
+                                     }
+                                 ],
+                  "certifications":  [
+                                         {
+                                             "title":  "Mern stack course ",
+                                             "issuer":  "Apna College",
+                                             "date":  "2025",
+                                             "credentialUrl":  ""
+                                         },
+                                         {
+                                             "title":  "Data Structures and Algorithms",
+                                             "issuer":  "Apna College",
+                                             "date":  "2025",
+                                             "credentialUrl":  ""
+                                         },
+                                         {
+                                             "date":  "2025",
+                                             "title":  "AI Mastry",
+                                             "issuer":  "Udemy",
+                                             "credentialUrl":  ""
+                                         },
+                                         {
+                                             "date":  "2026",
+                                             "title":  " Web Developement Internship ",
+                                             "issuer":  "Labmentix",
+                                             "credentialUrl":  ""
+                                         }
+                                         
+                                     ],
+                  "hobbies":  [
+                                  "Dancing",
+                                  "Yoga"
+                              ]
+              },
+    "skills":  {
+                   "programming":  [
+                                       "Python",
+                                       "C++",
+                                       "C",
+                                       "JavaScript",
+                                       "java"
+                                   ],
+                   "webDevelopment":  [
+                                          "HTML",
+                                          "CSS",
+                                          "React.js",
+                                          "Tailwind CSS"
+                                          
+                                      ],
+                   "database":  [
+                                    "MongoDB",
+                                    "MySQL"
+                                ],
+                   "computerScience":  [
+                                           "Data Structures",
+                                           "Algorithms",
+                                           "DBMS",
+                                           "OOPs"
+                                       ],
+                   "otherTechnologies":  [
+                                             "Machine Learning",
+                                             "Cloud Computing",
+                                             "AI"
+                                         ]
+               },
+    "projects":  [
+                     {
+                         "id":  "ai-tool-chatbot",
+                         "title":  "AI Tool Chatbot",
+                         "description":  "Built an interactive chatbot supporting text and voice communication using React.js and Web Speech API. Implemented responsive UI and real-time message handling.",
+                         "imageUrl":  "./AI-Tool-Chatbot.png",
+                         "tech":  [
+                                      "React",
+                                      "Web Speech API"
+                                  ],
+                         "githubUrl":  "https://github.com/sara-soni/ai-tool-project",
+                         "liveUrl":  ""
+                     },
+                     {
+                         "id":  "speech-to-text",
+                         "title":  "Speech To Text Application",
+                         "description":  "Full-stack MERN application integrated with Deepgram API for speech transcription. Implemented JWT and Google OAuth authentication with secure file uploads.",
+                         "imageUrl":  "./Speech-to-Text.png",
+                         "tech":  [
+                                      "React",
+                                      "Node.js",
+                                      "Express",
+                                      "MongoDB",
+                                      "Deepgram API"
+                                  ],
+                         "githubUrl":  "https://github.com/sara-soni/speech-to-text-app",
+                         "liveUrl":  "https://speech-to-text-app-ebon.vercel.app/"
+                     },
+                     {
+                         "id":  "remote-collab",
+                         "title":  "Remote Collaboration Tool",
+                         "description":  "Developed a real-time collaboration platform for communication, document sharing, and task management using React, Node.js, Express, and MongoDB. Implemented socket-based live updates and deployed using Render and Vercel.",
+                         "imageUrl":  "./Remote-Collaboration.png",
+                         "tech":  [
+                                      "React",
+                                      "Node.js",
+                                      "Express",
+                                      "MongoDB",
+                                      "Sockets"
+                                  ],
+                         "githubUrl":  "https://github.com/sarasoni/remote-collaboration-tool",
+                         "liveUrl":  ""
+                     }
+                 ]
+}
